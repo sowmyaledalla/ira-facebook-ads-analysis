@@ -1,0 +1,32 @@
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+venv/
+.env
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data files (raw data tracked separately or via DVC)
+# Uncomment if you do not want to track the raw CSV in git:
+# data/*.csv
+
+# Outputs are tracked so charts are visible on GitHub
+# outputs/ is intentionally NOT in this file
